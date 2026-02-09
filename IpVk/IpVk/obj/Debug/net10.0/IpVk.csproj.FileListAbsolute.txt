@@ -1,0 +1,17 @@
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\bin\Debug\net10.0\IpVk.exe
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\bin\Debug\net10.0\IpVk.deps.json
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\bin\Debug\net10.0\IpVk.runtimeconfig.json
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\bin\Debug\net10.0\IpVk.dll
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\bin\Debug\net10.0\IpVk.pdb
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.csproj.AssemblyReference.cache
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.AssemblyInfoInputs.cache
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.AssemblyInfo.cs
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.csproj.CoreCompileInputs.cache
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.csproj.Up2Date
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.dll
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\refint\IpVk.dll
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.pdb
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\IpVk.genruntimeconfig.cache
+C:\Users\temur\source\repos\IngaSam\ip-vk\IpVk\IpVk\obj\Debug\net10.0\ref\IpVk.dll
